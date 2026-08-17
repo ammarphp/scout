@@ -1,0 +1,8 @@
+{
+  "companies": [
+    {"name": "Datadog", "slug": "datadog", "tier": "2", "thesis": "Large analytics-heavy product org; steady analyst hiring.", "boards": [{"ats": "greenhouse", "token": "datadog"}]},
+    {"name": "Figma", "slug": "figma", "tier": "1", "thesis": "Strong data culture; product analytics is a first-class team.", "boards": [{"ats": "greenhouse", "token": "figma"}]},
+    {"name": "Vercel", "slug": "vercel", "tier": "2", "thesis": "Growth-stage; experimentation-minded.", "boards": [{"ats": "greenhouse", "token": "vercel"}]},
+    {"name": "Ramp", "slug": "ramp", "tier": "1", "thesis": "Analytics-led fintech; hires analytics engineers steadily.", "boards": [{"ats": "greenhouse", "token": "ramp"}]}
+  ]
+}

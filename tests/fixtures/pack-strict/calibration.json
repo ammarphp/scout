@@ -1,0 +1,14 @@
+{
+  "caps": {
+    "cohort_match": 10,
+    "junior": 8,
+    "unverified": 7,
+    "years_2_4_commercial": 7,
+    "years_2_4_technical": 6,
+    "years_5_plus": 6,
+    "wrong_cohort": 6,
+    "domain_gap_moderate": 7,
+    "domain_gap_large": 5
+  },
+  "experience_model": "Screeners and interview panels will evaluate Sam as an EXCEPTIONAL INCOMING GRADUATE, at most a fresh graduate with 1-2 years. Their pre-degree founder tenure counts as roughly a 1-year experience bonus post-graduation, NOT as multiple years of credited professional experience. Score every posting from that seat, and remember that even when they pass a screen, they compete at interview against people who actually hold the experience the posting describes."
+}

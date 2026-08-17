@@ -1,0 +1,10 @@
+# Resume variants: the documents you actually maintain. The scorer assigns
+# exactly one per role; the dashboard renders whatever ids exist here.
+
+[[variant]]
+id = "ANALYTICS"
+line = "Metrics-stack ownership first; experiment review; dashboard impact."
+
+[[variant]]
+id = "ENGINEER"
+line = "dbt/SQL depth first; instrumentation; self-serve tooling."

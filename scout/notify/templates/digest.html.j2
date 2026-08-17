@@ -1,0 +1,50 @@
+<div style="font-family: -apple-system, Segoe UI, sans-serif; max-width: 680px; margin: 0 auto; color: #1a1a1a;">
+  <h2 style="margin-bottom: 2px;">Scout digest, {{ date }}</h2>
+  {% if narrative %}<p style="font-size: 15px;">{{ narrative }}</p>{% endif %}
+
+  {% if red %}
+  <div style="border-left: 4px solid #c0392b; padding: 8px 12px; background: #fdf0ef; margin: 12px 0;">
+    <strong style="color: #c0392b;">RED, act on these</strong>
+    <ul style="margin: 6px 0;">
+      {% for r in red %}<li><a href="{{ r.url }}">{{ r.text }}</a></li>{% endfor %}
+    </ul>
+  </div>
+  {% endif %}
+
+  {% if quiet %}<p>Quiet day. Nothing new cleared the bar and no deadlines moved. The most useful hour today is on the pipeline board, not the inbox.</p>{% endif %}
+
+  {% if new_scores %}
+  <h3>New scored postings</h3>
+  <table cellpadding="6" style="border-collapse: collapse; width: 100%;">
+    {% for s in new_scores %}
+    <tr style="border-bottom: 1px solid #eee;">
+      <td style="white-space: nowrap;"><strong>{{ s.score }}/10</strong></td>
+      <td><a href="{{ s.url }}">{{ s.company or "Unknown" }}: {{ s.title }}</a><br>
+        <span style="color: #555; font-size: 13px;">{{ s.location }} | {{ s.verdict }} | variant {{ s.resume_variant }}{% if s.deadline_date %} | deadline {{ s.deadline_date }}{% endif %}</span><br>
+        <span style="font-size: 13px;">{{ s.rationale }}</span></td>
+    </tr>
+    {% endfor %}
+  </table>
+  {% endif %}
+
+  {% if closed %}
+  <h3>Closed since yesterday</h3>
+  <ul>{% for c in closed %}<li>{{ c.company or "Unknown" }}: {{ c.title }}</li>{% endfor %}</ul>
+  {% endif %}
+
+  {% if proposals %}
+  <h3>Discovery proposals awaiting review</h3>
+  <ul>{% for p in proposals %}<li><a href="{{ dashboard }}/system">{{ p.content_md.splitlines()[2][:120] }}</a></li>{% endfor %}</ul>
+  {% endif %}
+
+  {% if failing %}
+  <h3 style="color: #c0392b;">System warnings</h3>
+  <ul>{% for f in failing %}<li>{{ f.company or "aggregate" }} board ({{ f.ats or "run" }}): {{ f.error }}</li>{% endfor %}</ul>
+  {% endif %}
+  {% if unscored %}<p style="color: #b07d00;">{{ unscored }} postings could not be scored and are flagged unscored in the review queue.</p>{% endif %}
+  {% if backlog and backlog.pending %}<p style="color: #6b7280; font-size: 13px;">{{ backlog.pending }} postings awaiting a first score{% if backlog.oldest %}, oldest first seen {{ backlog.oldest[:10] }}{% endif %}.</p>{% endif %}
+  {% if orphans %}<p style="color: #b07d00;">{{ orphans }} Tier 1 and 2 companies have no working board, so their postings cannot be detected. See the System page.</p>{% endif %}
+  {% if delivery_failures %}<p style="color: #c0392b;">{{ delivery_failures|length }} alert or heartbeat deliveries failed since the last digest.</p>{% endif %}
+
+  <p style="color: #888; font-size: 12px;">Dashboard: <a href="{{ dashboard }}/review">{{ dashboard }}/review</a></p>
+</div>

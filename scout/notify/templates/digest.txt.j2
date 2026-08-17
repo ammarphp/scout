@@ -1,0 +1,32 @@
+SCOUT DIGEST, {{ date }}
+{% if narrative %}
+{{ narrative }}
+{% endif %}
+{% if red %}
+RED, ACT ON THESE
+{% for r in red %}* {{ r.text }}
+  {{ r.url }}
+{% endfor %}{% endif %}
+{% if quiet %}Quiet day. Nothing new cleared the bar and no deadlines moved.
+{% endif %}
+{% if new_scores %}
+NEW SCORED POSTINGS
+{% for s in new_scores %}[{{ s.score }}/10] {{ s.company or "Unknown" }}: {{ s.title }} ({{ s.location }})
+  {{ s.verdict }} | variant {{ s.resume_variant }}{% if s.deadline_date %} | deadline {{ s.deadline_date }}{% endif %}
+  {{ s.rationale }}
+  {{ s.url }}
+{% endfor %}{% endif %}
+{% if closed %}
+CLOSED SINCE YESTERDAY
+{% for c in closed %}* {{ c.company or "Unknown" }}: {{ c.title }}
+{% endfor %}{% endif %}
+{% if failing %}
+SYSTEM WARNINGS
+{% for f in failing %}* {{ f.company or "aggregate" }} board ({{ f.ats or "run" }}): {{ f.error }}
+{% endfor %}{% endif %}
+{% if unscored %}{{ unscored }} postings unscored, see review queue.
+{% endif %}{% if backlog and backlog.pending %}{{ backlog.pending }} postings awaiting a first score{% if backlog.oldest %}, oldest first seen {{ backlog.oldest[:10] }}{% endif %}.
+{% endif %}{% if orphans %}{{ orphans }} Tier 1 and 2 companies have no working board.
+{% endif %}{% if delivery_failures %}{{ delivery_failures|length }} alert or heartbeat deliveries failed.
+{% endif %}
+Dashboard: {{ dashboard }}/review

@@ -1,0 +1,29 @@
+# The gate switchboard: which deterministic kill patterns apply to YOU.
+# Every pattern is always detected; these flags decide which ones KILL a
+# posting versus merely flag it for information.
+
+needs_sponsorship = false      # sponsorship language is informational only
+us_citizen = true              # citizenship-required roles are fine
+us_person = true               # ITAR/export "US person" roles are fine
+has_phd = false                # PhD-required roles kill
+security_clearance = "none"    # clearance-required roles kill
+enrolled_program = "none"      # not a student: program-restricted roles kill
+
+[identity]
+affinities = ["their state university", "Denver"]
+name = "Alex Rivera"
+subject = "they"       # he | she | they
+object = "them"
+possessive = "their"
+[cohort]
+type = "experienced"           # new-grad cohort logic off
+years = 3                      # re-centers the experience caps
+
+[locations]
+# allow/deny/deny_departments/senior_functions EXTEND the engine's built-in
+# vocabulary (they never shrink it); us_only replaces.
+us_only = true
+allow = ["remote", "denver", "colorado"]
+deny = []
+deny_departments = ["human resources", "legal", "facilities", "recruiting"]
+senior_functions = []

@@ -1,0 +1,216 @@
+{
+  "_comment": "Edit include_title/exclude_title to retune. Buckets become the section headers in the digest.",
+  "sources": [
+    {
+      "ats": "greenhouse",
+      "company": "Anthropic",
+      "token": "anthropic"
+    },
+    {
+      "ats": "greenhouse",
+      "company": "Databricks",
+      "token": "databricks"
+    },
+    {
+      "ats": "greenhouse",
+      "company": "Scale AI",
+      "token": "scaleai"
+    },
+    {
+      "ats": "greenhouse",
+      "company": "Stripe",
+      "token": "stripe"
+    },
+    {
+      "ats": "greenhouse",
+      "company": "Figma",
+      "token": "figma"
+    },
+    {
+      "ats": "greenhouse",
+      "company": "Bridgewater",
+      "token": "bridgewatercampusrecruiting"
+    },
+    {
+      "ats": "ashby",
+      "company": "OpenAI",
+      "token": "openai"
+    },
+    {
+      "ats": "ashby",
+      "company": "Ramp",
+      "token": "ramp"
+    },
+    {
+      "ats": "ashby",
+      "company": "Sierra",
+      "token": "sierra"
+    },
+    {
+      "ats": "ashby",
+      "company": "Cursor",
+      "token": "cursor"
+    },
+    {
+      "ats": "ashby",
+      "company": "Notion",
+      "token": "notion"
+    },
+    {
+      "ats": "lever",
+      "company": "Palantir",
+      "token": "palantir"
+    },
+    {
+      "ats": "workday",
+      "company": "NVIDIA",
+      "host": "nvidia.wd5.myworkdayjobs.com",
+      "tenant": "nvidia",
+      "site": "NVIDIAExternalCareerSite"
+    },
+    {
+      "ats": "workday",
+      "company": "AMD",
+      "host": "amd.wd1.myworkdayjobs.com",
+      "tenant": "amd",
+      "site": "External"
+    },
+    {
+      "ats": "ashby",
+      "company": "Lambda",
+      "token": "lambda"
+    },
+    {
+      "ats": "ashby",
+      "company": "Physical Intelligence",
+      "token": "physicalintelligence"
+    },
+    {
+      "ats": "greenhouse",
+      "company": "Figure",
+      "token": "figureai"
+    },
+    {
+      "ats": "ashby",
+      "company": "Periodic Labs",
+      "token": "periodic-labs"
+    }
+  ],
+  "include_title": {
+    "1_new_grad": [
+      "new grad",
+      "new college grad",
+      "university grad",
+      "class of 2027",
+      "2027 start",
+      "early career",
+      "rotational",
+      "rotation program"
+    ],
+    "2_hardware_pm": [
+      "account technologist",
+      "business unit analyst",
+      "commercial strategy analyst",
+      "market development",
+      "platform product manager",
+      "portfolio planner",
+      "product manager, compute",
+      "product manager, infrastructure",
+      "product marketing engineer",
+      "product planning",
+      "silicon product",
+      "technical enablement",
+      "technical product marketing"
+    ],
+    "3_forward_deployed": [
+      "data product",
+      "data strategy",
+      "deployment strategist",
+      "forward deployed",
+      "forward deployed product",
+      "forward-deployed",
+      "internal tools",
+      "solutions architect",
+      "technical account"
+    ],
+    "4_strategy_bizops": [
+      "bizops",
+      "business operations",
+      "chief of staff",
+      "commercialization",
+      "company strategy",
+      "corporate development",
+      "corporate strategy",
+      "founder's associate",
+      "founders associate",
+      "member of business staff",
+      "member of operations staff",
+      "member of product staff",
+      "operations staff",
+      "product operations",
+      "research operations",
+      "research partnerships",
+      "special projects",
+      "strategic finance",
+      "strategic project",
+      "strategy & operations",
+      "strategy and operations"
+    ],
+    "5_tpm_policy": [
+      "agent evaluation",
+      "policy analyst",
+      "policy manager",
+      "program manager, compute",
+      "research infrastructure",
+      "safeguards",
+      "scientific program manager",
+      "technical program manager",
+      "trust & safety"
+    ]
+  },
+  "exclude_title": [
+    "senior",
+    "staff",
+    "principal",
+    "director",
+    "head of",
+    "vp,",
+    "vice president",
+    "engineering manager",
+    "group manager",
+    "people manager",
+    "sr.",
+    "sr ",
+    "intern",
+    "internship",
+    "phd",
+    "postdoc",
+    "recruiter",
+    "recruiting",
+    "sales representative",
+    "account executive",
+    "public sector",
+    "us government",
+    "government -",
+    "defense",
+    "clearance"
+  ],
+  "locations": [
+    "san francisco",
+    "new york",
+    "bay area",
+    "santa clara",
+    "seattle",
+    "bellevue",
+    "mountain view",
+    "palo alto",
+    "austin",
+    "chicago",
+    "boston",
+    "washington",
+    "united states",
+    "us",
+    "remote",
+    "philadelphia"
+  ]
+}

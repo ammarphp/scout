@@ -1,0 +1,19 @@
+[[variant]]
+id = "FDE"
+line = "Operator-first: founder story, client work, deployment credibility."
+
+[[variant]]
+id = "STRAT"
+line = "Strategy-first: full founder arc, consulting exposure, debate."
+
+[[variant]]
+id = "SEMI"
+line = "Hardware-adjacent: engagement work, porting project, embedded."
+
+[[variant]]
+id = "LAB"
+line = "Research-adjacent: physics pipeline as systems work."
+
+[[variant]]
+id = "MACRO"
+line = "Markets-facing: founder-through-crisis, probability coursework."

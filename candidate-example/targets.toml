@@ -1,0 +1,10 @@
+# Title families: regex patterns; a matching title always survives the
+# seniority and department filters and is never routed away unscored.
+title_families = [
+  "product analyst",
+  "product data scientist",
+  "analytics engineer",
+  "data analyst",
+  "(?:growth|experimentation) analyst",
+  "business intelligence",
+]

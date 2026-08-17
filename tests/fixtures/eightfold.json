@@ -1,0 +1,23 @@
+{
+ "count": 2,
+ "positions": [
+  {
+   "id": 127001,
+   "name": "BU Analyst - Catalyst Rotation Program",
+   "location": "Boise, ID",
+   "locations": ["Boise, ID", "San Jose, CA"],
+   "canonicalPositionUrl": "https://micron.eightfold.ai/careers/job/127001",
+   "job_description": "Two 6-month rotations across product planning, business operations, corporate strategy and outbound marketing.",
+   "t_update": 1753600000
+  },
+  {
+   "id": 127002,
+   "name": "New College Grad - Product Manager, HBM",
+   "location": "Boise, ID",
+   "locations": ["Boise, ID"],
+   "canonicalPositionUrl": "https://micron.eightfold.ai/careers/job/127002",
+   "job_description": "PhD required. High Bandwidth Memory product management for new college graduates with doctoral research background.",
+   "t_update": 1753600001
+  }
+ ]
+}

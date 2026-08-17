@@ -1,0 +1,25 @@
+needs_sponsorship = true
+us_citizen = false
+us_person = false
+has_phd = false
+security_clearance = "none"
+enrolled_program = "bachelors"
+
+[identity]
+affinities = ["their university", "Lagos"]
+name = "Sam Okafor"
+subject = "they"       # he | she | they
+object = "them"
+possessive = "their"
+[cohort]
+type = "new_grad"
+graduation_year = 2027
+
+[locations]
+# allow/deny/deny_departments/senior_functions EXTEND the engine's built-in
+# vocabulary (they never shrink it); us_only replaces.
+us_only = true
+allow = []
+deny = []
+deny_departments = ["human resources", "legal", "facilities", "recruiting"]
+senior_functions = []

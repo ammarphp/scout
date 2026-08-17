@@ -1,0 +1,31 @@
+{% extends "base.html.j2" %}
+{% block content %}
+<h1>Companies</h1>
+<form method="get" class="card" style="display:flex; gap:8px; align-items:center;">
+  <select name="tier"><option value="">tier</option>
+    {% for t in ["1","2","3","watch","blocked"] %}<option {% if tier==t %}selected{% endif %}>{{ t }}</option>{% endfor %}
+  </select>
+  <select name="category"><option value="">category</option>
+    {% for cat in cats %}<option {% if category==cat %}selected{% endif %}>{{ cat }}</option>{% endfor %}
+  </select>
+  <select name="channel"><option value="">channel</option>
+    {% for ch in ["portal","apply_note","cold","network","watch"] %}<option {% if channel==ch %}selected{% endif %}>{{ ch }}</option>{% endfor %}
+  </select>
+  <input name="q" value="{{ q }}" placeholder="search">
+  <button class="primary">Filter</button>
+  <span class="muted">{{ rows|length }} companies</span>
+</form>
+<div class="grid">
+{% for c in rows %}
+  <div class="card">
+    <strong><a href="/companies/{{ c.id }}">{{ c.name }}</a></strong>
+    <span class="tier tier-{{ c.tier }}">{{ c.tier or "?" }}</span>
+    <span class="pill">{{ c.category or "" }}</span>
+    <span class="pill">{{ c.channel or "" }}</span>
+    {% if c.open_postings %}<span class="ok">{{ c.open_postings }} open</span>{% endif %}
+    <div class="muted">{{ (c.thesis or "")[:140] }}</div>
+    <div class="muted">sponsorship: {{ c.sponsorship }}{% if c.funding %} | {{ c.funding[:40] }}{% endif %}</div>
+  </div>
+{% endfor %}
+</div>
+{% endblock %}

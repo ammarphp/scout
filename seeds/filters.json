@@ -1,0 +1,9 @@
+{
+ "_comment": "Ingest filters. Edit and run: python3 -m scout.cli filter --apply. Remove a rule name from 'enabled' to turn it off entirely.",
+ "enabled": [
+  "location",
+  "department",
+  "senior_specialist"
+ ],
+ "_note_uk": "US only for now. UK is a later exploration: GovAI sponsors UK visas and Prometheus has a London office. To open it, add 'london' and 'united kingdom' to allow_locations and set us_only false, then run: scout filter --undo location && scout filter --apply"
+}

@@ -1,0 +1,36 @@
+# Fictional ledger for the strict test persona.
+
+[[deadline]]
+slug = "acme-consulting"
+date = "2026-09-01"
+action = "Analyst Class of 2027; STRAT variant, referral first."
+status = "preparing"
+
+[[deadline]]
+slug = "initech"
+action = "APM New Grad open now; FDE variant."
+status = "watching"
+
+[[contact]]
+slug = "acme-consulting"
+label = "Engagement manager from summer project"
+state = "warmed"
+cadence_days = 10
+due_in_days = 0
+note = "Warmest thread; decays fastest."
+
+[[contact]]
+slug = "initech"
+label = "Product lead met at campus talk"
+state = "opened"
+cadence_days = 21
+due_in_days = 7
+note = "Send the follow-up note with the project link."
+
+[[contact]]
+slug = "globex"
+label = "Alum in strategy org"
+state = "cold"
+cadence_days = 30
+due_in_days = 14
+note = "Intro via the physics mailing list."

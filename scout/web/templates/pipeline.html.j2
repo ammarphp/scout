@@ -1,0 +1,26 @@
+{% extends "base.html.j2" %}
+{% block content %}
+<h1>Pipeline</h1>
+<p class="muted" style="margin-top:-6px;">Everything here is self-reported: these are statuses you marked, not actions scout took. Scout never submits an application.</p>
+{% for s in statuses %}
+{% if grouped[s] %}
+<h2 style="text-transform:capitalize;">{{ s.replace("_"," ") }} <span class="muted">{{ grouped[s]|length }}</span></h2>
+{% for a in grouped[s] %}
+<div class="card" style="display:flex; justify-content:space-between; gap:10px;">
+  <div>
+    <strong>{{ a.company or "General" }}</strong> {{ a.title or a.next_action or "" }}
+    {% if a.variant_sent %}<span class="pill">{{ a.variant_sent }}</span>{% endif %}
+    {% if a.deadline %}<span class="{% if a.deadline <= (a.updated_at[:10]) %}red{% endif %}">deadline {{ a.deadline }}</span>{% endif %}
+    <div class="muted">{{ a.notes or "" }}</div>
+  </div>
+  <form method="post" action="/applications/{{ a.id }}/status" style="white-space:nowrap;">
+    <select name="status">{% for st in statuses %}<option {% if st==a.status %}selected{% endif %}>{{ st }}</option>{% endfor %}</select>
+    <input name="next_action" placeholder="next action" size="16">
+    <button class="primary">Update</button>
+  </form>
+</div>
+{% endfor %}
+{% endif %}
+{% endfor %}
+{% if not grouped.values()|select|list %}<div class="card">Nothing in the pipeline yet.</div>{% endif %}
+{% endblock %}

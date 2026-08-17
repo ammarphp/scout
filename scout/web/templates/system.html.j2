@@ -1,0 +1,76 @@
+{% extends "base.html.j2" %}
+{% block content %}
+<h1>System</h1>
+
+{% if proposals %}
+<h2>Discovery inbox</h2>
+{% for p in proposals %}
+<div class="card">
+  <div class="dossier">{{ p.content_md|md|safe }}</div>
+  <form class="inline" method="post" action="/dossiers/{{ p.id }}/discovery">
+    <input type="hidden" name="decision" value="approve"><button class="primary">Approve into universe</button>
+  </form>
+  <form class="inline" method="post" action="/dossiers/{{ p.id }}/discovery">
+    <input type="hidden" name="decision" value="decline"><button>Decline</button>
+  </form>
+</div>
+{% endfor %}
+{% endif %}
+
+{% if excluded %}
+<h2>Filtered before scoring <span class="muted">{{ excluded.values()|sum }} postings never reach the judge</span></h2>
+<div class="card">
+  <p class="muted">
+    {% for reason, n in excluded.items() %}<strong>{{ n }}</strong> {{ reason }}{% if not loop.last %}, {% endif %}{% endfor %}.
+    Edit <code>seeds/filters.json</code> and run <code>scout filter --apply</code>, or reverse a whole rule with <code>scout filter --undo &lt;reason&gt;</code>.
+  </p>
+  <p class="muted">Random sample from your Tier 1 and 2 companies, so a bad rule shows itself:</p>
+  <table>
+  {% for e in excluded_sample %}
+  <tr><td class="muted" style="white-space:nowrap;">{{ e.excluded_reason }}</td>
+      <td>{{ e.company }}</td>
+      <td><a href="{{ e.url }}" target="_blank" rel="noopener">{{ e.title }}</a></td>
+      <td class="muted">{{ e.location }}</td></tr>
+  {% endfor %}
+  </table>
+</div>
+{% endif %}
+
+
+<h2>Board health</h2>
+<div class="card"><table>
+<tr><th>company</th><th>ats</th><th>state</th><th>last ok</th></tr>
+{% for b in boards %}
+<tr><td>{{ b.company or "aggregate" }}</td><td>{{ b.ats }}</td>
+    <td>{% if not b.enabled %}<span class="muted">disabled</span>
+        {% elif b.consecutive_failures >= 3 and b.acknowledged_failure %}
+          <span class="muted" title="{{ b.notes }}">known broken x{{ b.consecutive_failures }}</span>
+        {% elif b.consecutive_failures >= 3 %}<span class="red">failing x{{ b.consecutive_failures }}</span>
+        {% elif b.consecutive_failures > 0 %}<span>flaky x{{ b.consecutive_failures }}</span>
+        {% else %}<span class="ok">ok</span>{% endif %}</td>
+    <td class="muted">{{ (b.last_ok_at or "never")[:16] }}</td></tr>
+{% endfor %}
+</table></div>
+
+<h2>Judge calls</h2>
+<div class="card"><table>
+{% for e in judge_calls %}
+<tr><td class="muted">{{ e.ts[:16] }}</td><td>{{ (e.payload_json|payload).prompt_name }}</td>
+    <td>{% if (e.payload_json|payload).ok %}<span class="ok">ok</span>{% else %}<span class="red">failed</span>{% endif %}
+        {{ (e.payload_json|payload).seconds }}s</td></tr>
+{% else %}<tr><td class="muted">No judge calls yet.</td></tr>{% endfor %}
+</table></div>
+
+<h2>Meta</h2>
+<div class="card"><table>
+{% for k, v in meta.items() %}<tr><td>{{ k }}</td><td class="muted">{{ v[:90] }}</td></tr>{% endfor %}
+</table></div>
+
+<h2>Event tail</h2>
+<div class="card"><table>
+{% for e in events %}
+<tr><td class="muted">{{ e.ts[:16] }}</td><td>{{ e.kind }}</td>
+    <td class="muted" style="word-break:break-all;">{{ (e.payload_json or "")[:110] }}</td></tr>
+{% endfor %}
+</table></div>
+{% endblock %}

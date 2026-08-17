@@ -1,0 +1,1546 @@
+{
+ "jobs": [
+  {
+   "data": {
+    "slug": "88725",
+    "language": "en-us",
+    "languages": [
+     "en-us"
+    ],
+    "client_code": "amd",
+    "req_id": "88725",
+    "title": "Test Engineer",
+    "description": "<strong class=\"jdheading\"></strong><br><br><p style=\"margin: 0px;\"><span style=\"font-size: 12pt;\"><strong><span style=\"font-family: 'Arial',sans-serif;\">ADVANCE YOUR CAREER. ADVANCE THE WORLD.</span></strong></span></p><p style=\"margin: 0px;\"><span style=\"font-family: Arial, sans-serif; font-size: 12pt;\">At AMD, we believe technology can change lives for the better. It can heal us, entertain us, and make us more connected, productive, and understanding of the world around us. And we\u2019re looking f",
+    "location_name": "TW,Hsinchu-Rant Plaza",
+    "street_address": "No. 101, Sec. 2, Gongdao 5th Rd., East Dist.",
+    "city": "Hsinchu",
+    "country": "Taiwan",
+    "country_code": "TW",
+    "postal_code": "300046",
+    "location_type": "LAT_LNG",
+    "latitude": 24.80361,
+    "longitude": 120.96861,
+    "categories": [
+     {
+      "name": "Engineering"
+     }
+    ],
+    "tags3": [
+     "TWD NT$1,797,400.00/Yr."
+    ],
+    "tags4": [
+     "Global Careers (do not use for US or Canada)"
+    ],
+    "department": "",
+    "salary_value": 0,
+    "salary_min_value": 0,
+    "salary_max_value": 0,
+    "employment_type": "FULL_TIME",
+    "qualifications": "<p style=\"margin: 0px;\"><span style=\"font-size: 12pt;\"><em><span style=\"font-family: 'Arial',sans-serif; color: black;\">Benefits offered are described:&nbsp; </span></em><span style=\"font-family: 'Arial',sans-serif; color: black;\"><a href=\"https://www.amd.com/en/corporate/careers/benefits.html\" target=\"_blank\" rel=\"noopener\">AMD benefits at a glance</a>.</span></span></p><p style=\"margin: 0px;\"><span style=\"color: black; font-size: 12pt;\">&nbsp;</span></p><p style=\"margin: 0px;\"><span style=\"font-size: 12pt;\"><em><span style=\"font-family: 'Arial',sans-serif; color: black;\">AMD does not accept unsolicited resumes from headhunters, recruitment agencies, or fee-based recruitment services. AMD and its subsidiaries are equal opportunity, inclusive employers and will consider all applicants without regard to age, ancestry, color, marital status, medical condition, mental or physical disability, national origin, race, religion, political and/or third-party affiliation, sex, pregnancy, sexual orientation, gender identity, military or veteran status, or any other characteristic protected by law.&nbsp;&nbsp; We encourage applications from all qualified candidates and will accommodate applicants&rsquo; needs under the respective laws throughout all stages of the recruitment and selection process.</span></em></span></p><p style=\"margin: 0px;\"><span style=\"color: black; font-size: 12pt;\">&nbsp;</span></p><p style=\"margin: 0px;\"><span style=\"font-size: 12pt;\"><em><span style=\"font-family: 'Arial',sans-serif; color: black;\">AMD may use Artificial Intelligence to help screen, assess or select applicants for this position.&nbsp; AMD&rsquo;s &ldquo;Responsible AI Policy&rdquo; is available <a href=\"https://www.amd.com/en/legal/responsible-ai-use-policy.html\" target=\"_blank\" rel=\"noopener\">here.</a></span></em></span></p><p style=\"margin: 0px;\"><span style=\"font-size: 12pt;\"><em><span style=\"font-family: 'Arial',sans-serif; color: black;\">&nbsp;</span></em></span></p><p style=\"margin: 0px;\"><span style=\"font-size: 12pt;\"><em><span style=\"font-family: 'Arial',sans-serif; color: black;\">This posting is for an existing vacancy.</span></em></span></p>",
+    "hiring_organization": "Advanced Micro Devices, Inc",
+    "hiring_organization_logo": "https://www.amd.com/content/dam/code/images/header/amd-header-logo.svg",
+    "responsibilities": "<p style=\"margin: 0px; text-align: justify;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><strong>THE ROLE:</strong></span></p><p style=\"margin: 0px; text-align: justify;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">The Board and System Test Engineering group is responsible for activities of the full product life cycle. Activities include pre-silicon phase such as driving design for test and manufacturability, test plans, etc.; new product introduction (NPI) phase such as development of automated test equipment (ATE) test solutions, verification, and validation of product performance; production phase such as driving down costs through test time reduction and yield improvement and high customer quality.</span></p><p style=\"margin: 0px; text-align: justify;\">&nbsp;</p><p style=\"margin: 0px; text-align: justify;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Job responsibilities for this position include board/system test leadership at the factory, debug of test interface HW, develop test plans, board issue debug, data analysis for device performance, HW/SW &amp; system integration, characterization test, releasing cost effective production test solutions into mass production, test support in production, yield improvement and test time reduction activities.</span></p><p style=\"margin: 0px; text-align: justify;\">&nbsp;</p><p style=\"margin: 0px; text-align: justify;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><strong>KEY RESPONSIBILITIES:</strong></span></p><ul style=\"margin-top: 0in; text-align: justify;\"><li style=\"font-family: arial, helvetica, sans-serif;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">You will work closely with multi-functional teams, circuit and logic design, verification, test engineering to accomplish tasks.</span></li><li style=\"font-family: arial, helvetica, sans-serif;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">You will work closely with our vendors.</span></li><li style=\"font-family: arial, helvetica, sans-serif;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">You will lead a cross-function Engineering team to help guide our GPU and datacenter products from NPI to mass production. Along the way, you will help to identify and solve a wide range of issues that are blocking the volume ramp.</span></li><li style=\"font-family: arial, helvetica, sans-serif;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">You will initiate debug activities onsite at the factory and with your peers at AMD.</span></li><li style=\"font-family: arial, helvetica, sans-serif;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Applicants should be experienced in HW troubleshooting with excellent communication and leadership skills.</span></li><li style=\"font-family: arial, helvetica, sans-serif;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Ability to work with common bench top test equipment (oscilloscope, spectrum analyzer, logic analyzer, power supplies, etc).</span></li><li style=\"font-family: arial, helvetica, sans-serif;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Able to work independently and with good initiative/leadership to overcome technical challenges.</span></li><li style=\"font-family: arial, helvetica, sans-serif;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Coordinate/lead closely with peers &amp; seniors to ensure timely and effective communication of all assigned work activities.</span></li><li style=\"font-family: arial, helvetica, sans-serif;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">A self-starter is required and able to deal with a high-level of ambiguity.</span></li><li style=\"font-family: arial, helvetica, sans-serif;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Support server manufacturing bring-up/testing/training at the factory.</span></li></ul><p style=\"margin: 0px; text-align: justify;\">&nbsp;</p><p style=\"margin: 0px; text-align: justify;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><strong>PREFERRED EXPERIENCES:</strong></span></p><ul style=\"margin-top: 0in; text-align: justify;\"><li style=\"font-family: arial, helvetica, sans-serif;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">At least 2+ years of relevant experience in test manufacturing support.</span></li><li style=\"font-family: arial, helvetica, sans-serif;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Good knowledge of high-speed digital and analog circuits.</span></li><li style=\"font-family: arial, helvetica, sans-serif;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Good experience with the PCBA fabrication process.</span></li><li style=\"font-family: arial, helvetica, sans-serif;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Solid experience in supporting test in manufacturing.</span></li><li style=\"font-family: arial, helvetica, sans-serif;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Deep understanding of PC and server architecture.</span></li><li style=\"font-family: arial, helvetica, sans-serif;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Hardware Expertise with strong debugging and analytical skills.</span></li><li style=\"font-family: arial, helvetica, sans-serif;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Deep knowledge of electronic circuit debugging and analytical skills.</span></li><li style=\"font-family: arial, helvetica, sans-serif;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Solid experience of Linux Environment.</span></li><li style=\"font-family: arial, helvetica, sans-serif;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Familiar with Linux shell scripting and/or python programming.</span></li><li style=\"font-family: arial, helvetica, sans-serif;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Knowledge and hands on experience of setting up workloads in a hyper converged infrastructure highly desired.</span></li><li style=\"font-family: arial, helvetica, sans-serif;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">GPU, Server and/or Desktop PC motherboard design or debug experience.</span></li><li style=\"font-family: arial, helvetica, sans-serif;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Solid Experience in project management and in leading meetings.</span></li><li style=\"font-family: arial, helvetica, sans-serif;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Excellent verbal and written communication skills.</span></li><li style=\"font-family: arial, helvetica, sans-serif;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Excellent organizational and time management skills.</span></li><li style=\"font-family: arial, helvetica, sans-serif;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Good knowledge of both written and spoken English.</span></li></ul><p style=\"margin: 0px; text-align: justify;\">&nbsp;</p><p style=\"margin: 0px; text-align: justify;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><strong>ACADEMIC CREDENTIALS:</strong></span></p><p style=\"margin: 0px; text-align: justify;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">B.S. in Electrical or Computer Engineering with at least 5+ years of relevant experience or equivalent.</span></p><p style=\"margin: 0px; text-align: justify;\">&nbsp;</p><p style=\"margin: 0px; text-align: justify;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><strong>LOCATION:</strong></span></p><p style=\"margin: 0px; text-align: justify;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Hsinchu, Taiwan</span></p><p style=\"margin: 0px; text-align: justify;\">&nbsp;</p><p><span style=\"font-size: 12pt; font-family: arial, helvetica, sans-serif;\"><span style=\"margin: 0px; padding: 0px;\" data-contrast=\"auto\"><strong>#LI-SC1</strong></span></span></p><p><span style=\"font-size: 12pt; font-family: arial, helvetica, sans-serif;\"><span style=\"margin: 0px; padding: 0px;\" data-contrast=\"auto\"><strong>#LI-HYBRID</strong></span></span></p>",
+    "posted_date": "2026-07-31T00:58:00+0000",
+    "apply_url": "https://global-external-amd.icims.com/jobs/88725/login",
+    "internal": false,
+    "external": false,
+    "searchable": true,
+    "applyable": true,
+    "li_easy_applyable": true,
+    "ats_code": "icims",
+    "hiring_flow_name": "iCIMS ATS Hiring Flow",
+    "isFrontLineAIJob": false,
+    "meta_data": {
+     "mongo": {
+      "mongo_created": true
+     },
+     "openingjobs": {
+      "openingJobId": "0000c2f63dcd3e6271db57a1f08cdc3ee7d7"
+     },
+     "icims": {
+      "jps_is_public": true,
+      "primary_posted_site_object": {
+       "site": "global-external-amd",
+       "siteId": "6245c1b1-1919-49a5-9362-f476371d191b",
+       "datePosted": "2026-07-31T00:58:00+0000"
+      },
+      "date_updated": "2026-07-31T00:58:44Z",
+      "config_keys": {
+       "jobposting.external.company.name": "Advanced Micro Devices, Inc",
+       "jobposting.external.indeed.screenerquestions": "1",
+       "icims.external.xml.feeds": "icims.adzuna.xml.enabled,icims.aeroemploiformation.xml.enabled,icims.apec.xml.enabled,icims.careerbuilder.xml.enabled,icims.careerarc.xml.enabled,icims.careerlink.xml.enabled,icims.clearbold.xml.enabled,icims.constructionjobs.xml.enabled,icims.craigslist.xml.enabled,icims.cv-library.xml.enabled,icims.cvaden.xml.enabled,icims.direct-employers.xml.enabled,icims.hireheroesusa.xml.enabled,icims.hireahero.xml.enabled,icims.hirepurpose.xml.enabled,icims.hospitalcareers.xml.enabled,icims.iberempleos.xml.enabled,icims.indeed.xml.enabled,icims.inhersight.xml.enabled,icims.irishjobs.xml.enabled,icims.itjobscafe.xml.enabled,icims.jobbio.xml.enabled,icims.jobcase.xml.enabled,icims.jobsite.xml.enabled,icims.linkedin.xml.enabled,icims.monster.xml.enabled,icims.msep.xml.enabled,icims.nijobs.xml.enabled,icims.oneten.xml.enabled,icims.pallet-labs.xml.enabled,icims.paradox.xml.enabled,icims.practicematch.xml.enabled,icims.prideatwork.xml.enabled,icims.professionaldiversitynetwork.xml.enabled,icims.propellum.xml.enabled,icims.qkly.xml.enabled,icims.radancy.xml.enabled,icims.recruitnet.xml.enabled,icims.recruitmilitary.xml.enabled,icims.regionsjob.xml.enabled,icims.resume-library.xml.enabled,icims.snagajob.xml.enabled,icims.upward.xml.enabled,icims.vonq.xml.enabled,icims.webengineering.xml.enabled,icims.webscribble.xml.enabled,icims.ziprecruiter.xml.enabled,icims.zippia.xml.enabled,icims.nexxt.xml.enabled",
+       "portal.id": "204",
+       "jobposting.external.parent.organization.name": "Advanced Micro Devices, Inc",
+       "ccc.attract.portal.url": "https://careers.amd.com",
+       "icims.config.web.indeed.easy.apply": "0"
+      },
+      "revision_int": 4,
+      "uuid": "458d7b02-6dd5-454e-b4d2-a98b7263eae5"
+     },
+     "ats_job_hash": "88fa52946bd8da9cbca952b8736c7e1b",
+     "googlejobs": {
+      "jobName": "projects/helpful-passage-853/tenants/cb22eb5b-7e00-0000-0000-007edad744d3/jobs/94855030317687494"
+     },
+     "import_id": "d14bd082-ff23-474a-bf54-d78a776626cb",
+     "redirectOnApply": true,
+     "questionservice": {
+      "id": "45650014"
+     },
+     "canonical_url": "https://careers.amd.com/jobs/88725?lang=en-us",
+     "gdpr": false,
+     "last_mod": "2026-07-31T00:59:17+0000",
+     "elasticsearch": {
+      "es_created": true
+     },
+     "opensearch": {
+      "hit_score": "NaN",
+      "hit_explanation": null,
+      "hit_matched_queries": [
+       "internal",
+       "applyable",
+       "term-language",
+       "searchable",
+       "term-client_code"
+      ],
+      "hit_index": "jobs",
+      "hit_shard": null
+     },
+     "import_source": "ImporterService",
+     "client_code": "amd"
+    },
+    "update_date": "2026-07-31T00:59:17+0000",
+    "create_date": "2026-07-31T00:59:17+0000",
+    "category": [
+     " Engineering"
+    ],
+    "full_location": "Hsinchu, Taiwan",
+    "short_location": "Hsinchu, Taiwan",
+    "multipleLocations": false
+   }
+  },
+  {
+   "data": {
+    "slug": "87751",
+    "language": "en-us",
+    "languages": [
+     "en-us"
+    ],
+    "client_code": "amd",
+    "req_id": "87751",
+    "title": "Sr Customer Quality Engineer",
+    "description": "<strong class=\"jdheading\"></strong><br><br><p style=\"margin: 0px; padding: 0px; color: windowtext;\"><strong><span style=\"margin: 0px; padding: 0px; font-size: 12pt; font-family: Arial, Arial_EmbeddedFont, Arial_MSCustomFont, Arial_MSFontService, sans-serif;\" data-contrast=\"auto\"><span style=\"margin: 0px; padding: 0px;\">WHAT YOU DO AT AMD CHANGES EVERYTHING</span></span></strong><span style=\"margin: 0px; padding: 0px; font-size: 12pt; font-family: Arial, Arial_EmbeddedFont, Arial_MSCustomFont, Ar",
+    "location_name": "US,CA,San Jose",
+    "street_address": "2100 Logic Drive",
+    "city": "San Jose",
+    "state": "California",
+    "country": "United States",
+    "country_code": "US",
+    "postal_code": "95124",
+    "location_type": "LAT_LNG",
+    "latitude": 37.2563,
+    "longitude": -121.9229,
+    "categories": [
+     {
+      "name": "Engineering"
+     }
+    ],
+    "tags3": [
+     "USD $213,500.00/Yr."
+    ],
+    "tags4": [
+     "US Careers (External)"
+    ],
+    "tags5": [
+     "USD $170,800.00/Yr."
+    ],
+    "tags6": [
+     "USD $256,200.00/Yr."
+    ],
+    "tags7": [
+     "170800"
+    ],
+    "tags8": [
+     "256200"
+    ],
+    "department": "",
+    "salary_value": 0,
+    "salary_min_value": 0,
+    "salary_max_value": 0,
+    "employment_type": "FULL_TIME",
+    "qualifications": "<p style=\"margin: 0px;\"><span style=\"font-size: 12pt;\"><em><span style=\"font-family: 'Arial',sans-serif; color: black;\">Benefits offered are described:&nbsp; </span></em><span style=\"font-family: 'Arial',sans-serif; color: black;\"><a href=\"https://www.amd.com/en/corporate/careers/benefits.html\" target=\"_blank\" rel=\"noopener\">AMD benefits at a glance</a>.</span></span></p><p style=\"margin: 0px;\"><span style=\"color: black; font-size: 12pt;\">&nbsp;</span></p><p style=\"margin: 0px;\"><span style=\"font-size: 12pt;\"><em><span style=\"font-family: 'Arial',sans-serif; color: black;\">AMD does not accept unsolicited resumes from headhunters, recruitment agencies, or fee-based recruitment services. AMD and its subsidiaries are equal opportunity, inclusive employers and will consider all applicants without regard to age, ancestry, color, marital status, medical condition, mental or physical disability, national origin, race, religion, political and/or third-party affiliation, sex, pregnancy, sexual orientation, gender identity, military or veteran status, or any other characteristic protected by law.&nbsp;&nbsp; We encourage applications from all qualified candidates and will accommodate applicants&rsquo; needs under the respective laws throughout all stages of the recruitment and selection process.</span></em></span></p><p style=\"margin: 0px;\"><span style=\"color: black; font-size: 12pt;\">&nbsp;</span></p><p style=\"margin: 0px;\"><span style=\"font-size: 12pt;\"><em><span style=\"font-family: 'Arial',sans-serif; color: black;\">AMD may use Artificial Intelligence to help screen, assess or select applicants for this position.&nbsp; AMD&rsquo;s &ldquo;Responsible AI Policy&rdquo; is available <a href=\"https://www.amd.com/en/legal/responsible-ai-use-policy.html\" target=\"_blank\" rel=\"noopener\">here.</a></span></em></span></p><p style=\"margin: 0px;\"><span style=\"font-size: 12pt;\"><em><span style=\"font-family: 'Arial',sans-serif; color: black;\">&nbsp;</span></em></span></p><p style=\"margin: 0px;\"><span style=\"font-size: 12pt;\"><em><span style=\"font-family: 'Arial',sans-serif; color: black;\">This posting is for an existing vacancy.</span></em></span></p>",
+    "hiring_organization": "Advanced Micro Devices, Inc",
+    "hiring_organization_logo": "https://www.amd.com/content/dam/code/images/header/amd-header-logo.svg",
+    "responsibilities": "<div><p style=\"margin: 0px;\">&nbsp;</p><p style=\"margin: 0px;\">&nbsp;</p></div><div><p style=\"margin: 0px;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><strong>THE ROLE</strong></span></p></div><div><p style=\"margin: 0px;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">AMD is seeking an experienced Senior Customer Quality Engineer (CQE) to lead customer quality engagements for strategic Data Center, Embedded, and Adaptive Computing customers. The CQE serves as the primary quality interface between AMD and key customers, driving customer satisfaction, field quality improvement, issue resolution, and quality leadership throughout the product lifecycle.</span></p></div><div><p style=\"margin: 0px;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">This highly visible customer-facing role requires strong technical expertise, quality engineering experience, data-driven decision making, and the ability to influence cross-functional teams. The successful candidate will work closely with customers, sales, field application engineering, product line quality, operations, design, reliability, and manufacturing teams to drive rapid issue resolution and continuous quality improvement.</span></p><p style=\"margin: 0px;\">&nbsp;</p><p style=\"margin: 0px;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><strong>KEY RESPONSIBILITIES:</strong></span></p></div><div><div><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">This role serves as the primary customer quality lead for strategic customers, driving customer satisfaction, quality performance, and issue resolution across the product lifecycle. The position owns customer quality scorecards, leads critical escalations and root-cause investigations, and partners with cross-functional teams to improve product quality, reliability, and field performance. Responsibilities include supporting new product introductions, providing technical guidance on customer issues and failure analysis, leading customer audits and executive reviews, and acting as the voice of the customer within AMD. Through data-driven insights, process improvements, and collaboration across engineering, manufacturing, and quality teams, this role drives continuous improvement and operational excellence while strengthening customer relationships and business outcomes.2</span></div><div>&nbsp;</div><div><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><strong>PREFERRED EXPERIENCE:</strong></span></div></div><ul type=\"disc\"><li class=\"x_MsoNormal\" style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Proven experience in semiconductor, electronics, server, networking, embedded, or data center industries.</span></li><li class=\"x_MsoNormal\" style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Experience in Customer Quality Engineering, Product Quality, Reliability Engineering, Product Engineering, Failure Analysis, Customer Engineering, or Technical Support.</span></li><li class=\"x_MsoNormal\" style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Proven experience supporting hyperscale cloud customers, OEMs, ODMs, or large enterprise accounts.</span></li><li class=\"x_MsoNormal\" style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Strong understanding of semiconductor manufacturing, qualification, reliability, packaging, and test operations.</span></li><li class=\"x_MsoNormal\" style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Experience managing customer scorecards, DPPM targets, field quality performance, and quality improvement initiatives.</span></li><li class=\"x_MsoNormal\" style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Experience leading customer escalations, executive communications, and cross-functional problem-solving efforts.</span></li></ul><div><ul type=\"disc\"><li class=\"x_MsoNormal\" style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Familiarity with structured quality methodologies including 8D, RCA, FMEA, and Six Sigma.</span></li></ul></div><ul type=\"disc\"><li class=\"x_MsoNormal\" style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Experience with server platforms, x86 processors, GPUs, AI accelerators, FPGAs, adaptive computing, or embedded products is highly desirable.</span></li><li class=\"x_MsoNormal\" style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Excellent communication, presentation, and customer-facing skills.</span></li></ul><p><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">&nbsp;</span></p><p><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">&nbsp;</span></p><p><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><strong>ACADEMIC CREDENTIALS</strong></span></p><ul><li style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><strong>&nbsp;</strong>Bachelor of Science in Electrical Engineering, Computer Engineering, Mechanical Engineering, or related technical discipline. Advanced degree preferred.</span></li></ul><div><p style=\"margin: 0px;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><strong>LOCATION</strong></span></p></div><div><ul><li style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">San Jose, California</span></li></ul></div><p style=\"margin: 0px;\">&nbsp;</p><p style=\"margin: 0px;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><strong>This role is not eligible for visa sponsorship.</strong></span></p><p style=\"margin: 0px;\">&nbsp;</p><p style=\"margin: 0px;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><strong>#LI-AJ1</strong></span></p>",
+    "posted_date": "2026-07-30T22:31:00+0000",
+    "apply_url": "https://careers-amd.icims.com/jobs/87751/login",
+    "internal": false,
+    "external": false,
+    "searchable": true,
+    "applyable": true,
+    "li_easy_applyable": true,
+    "ats_code": "icims",
+    "hiring_flow_name": "iCIMS ATS Hiring Flow",
+    "isFrontLineAIJob": false,
+    "meta_data": {
+     "mongo": {
+      "mongo_created": true
+     },
+     "openingjobs": {
+      "openingJobId": "00003dc7714633a9f2ea7c6735fad0168fbd"
+     },
+     "icims": {
+      "jps_is_public": true,
+      "primary_posted_site_object": {
+       "site": "careers-amd",
+       "siteId": "c0855819-5879-4b81-8974-83b570f1d047",
+       "datePosted": "2026-07-30T22:31:00+0000"
+      },
+      "date_updated": "2026-07-30T22:31:43Z",
+      "config_keys": {
+       "jobposting.external.company.name": "Advanced Micro Devices, Inc",
+       "jobposting.external.indeed.screenerquestions": "1",
+       "icims.external.xml.feeds": "icims.adzuna.xml.enabled,icims.aeroemploiformation.xml.enabled,icims.apec.xml.enabled,icims.careerbuilder.xml.enabled,icims.careerarc.xml.enabled,icims.careerlink.xml.enabled,icims.clearbold.xml.enabled,icims.constructionjobs.xml.enabled,icims.craigslist.xml.enabled,icims.cv-library.xml.enabled,icims.cvaden.xml.enabled,icims.direct-employers.xml.enabled,icims.hireheroesusa.xml.enabled,icims.hireahero.xml.enabled,icims.hirepurpose.xml.enabled,icims.hospitalcareers.xml.enabled,icims.iberempleos.xml.enabled,icims.indeed.xml.enabled,icims.inhersight.xml.enabled,icims.irishjobs.xml.enabled,icims.itjobscafe.xml.enabled,icims.jobbio.xml.enabled,icims.jobcase.xml.enabled,icims.jobsite.xml.enabled,icims.linkedin.xml.enabled,icims.monster.xml.enabled,icims.msep.xml.enabled,icims.nijobs.xml.enabled,icims.oneten.xml.enabled,icims.pallet-labs.xml.enabled,icims.paradox.xml.enabled,icims.practicematch.xml.enabled,icims.prideatwork.xml.enabled,icims.professionaldiversitynetwork.xml.enabled,icims.propellum.xml.enabled,icims.qkly.xml.enabled,icims.radancy.xml.enabled,icims.recruitnet.xml.enabled,icims.recruitmilitary.xml.enabled,icims.regionsjob.xml.enabled,icims.resume-library.xml.enabled,icims.snagajob.xml.enabled,icims.upward.xml.enabled,icims.vonq.xml.enabled,icims.webengineering.xml.enabled,icims.webscribble.xml.enabled,icims.ziprecruiter.xml.enabled,icims.zippia.xml.enabled,icims.nexxt.xml.enabled",
+       "portal.id": "17",
+       "jobposting.external.parent.organization.name": "Advanced Micro Devices, Inc",
+       "ccc.attract.portal.url": "https://careers.amd.com",
+       "icims.config.web.indeed.easy.apply": "0"
+      },
+      "revision_int": 6,
+      "uuid": "682c6c16-ce51-4e0b-9e91-f340097ba68a"
+     },
+     "ats_job_hash": "f50b18952a4e38f2f41bfbe4238320c3",
+     "googlejobs": {
+      "jobName": "projects/helpful-passage-853/tenants/cb22eb5b-7e00-0000-0000-007edad744d3/jobs/82783079839474374"
+     },
+     "import_id": "1e10070d-c524-4593-ba31-e611c4be1d37",
+     "redirectOnApply": true,
+     "questionservice": {
+      "id": "45467810"
+     },
+     "canonical_url": "https://careers.amd.com/jobs/87751?lang=en-us",
+     "gdpr": false,
+     "last_mod": "2026-07-30T22:32:11+0000",
+     "elasticsearch": {
+      "es_created": true
+     },
+     "opensearch": {
+      "hit_score": "NaN",
+      "hit_explanation": null,
+      "hit_matched_queries": [
+       "internal",
+       "applyable",
+       "term-language",
+       "searchable",
+       "term-client_code"
+      ],
+      "hit_index": "jobs",
+      "hit_shard": null
+     },
+     "import_source": "ImporterService",
+     "client_code": "amd"
+    },
+    "update_date": "2026-07-30T22:32:11+0000",
+    "create_date": "2026-07-30T22:32:11+0000",
+    "category": [
+     " Engineering"
+    ],
+    "full_location": "San Jose, California",
+    "short_location": "San Jose, California",
+    "multipleLocations": false
+   }
+  },
+  {
+   "data": {
+    "slug": "88610",
+    "language": "en-us",
+    "languages": [
+     "en-us"
+    ],
+    "client_code": "amd",
+    "req_id": "88610",
+    "title": "Fellow Software Engineer \u2014 AI Performance & Reliability",
+    "description": "<strong class=\"jdheading\"></strong><br><br><p style=\"margin: 0px;\"><span style=\"font-size: 12pt;\"><strong><span style=\"font-family: 'Arial',sans-serif;\">ADVANCE YOUR CAREER. ADVANCE THE WORLD.</span></strong></span></p><p style=\"margin: 0px;\"><span style=\"font-family: Arial, sans-serif; font-size: 12pt;\">At AMD, we believe technology can change lives for the better. It can heal us, entertain us, and make us more connected, productive, and understanding of the world around us. And we\u2019re looking f",
+    "location_name": "US,CA,San Jose",
+    "street_address": "2100 Logic Drive",
+    "city": "San Jose",
+    "state": "California",
+    "country": "United States",
+    "country_code": "US",
+    "postal_code": "95124",
+    "location_type": "LAT_LNG",
+    "latitude": 37.2563,
+    "longitude": -121.9229,
+    "categories": [
+     {
+      "name": "Engineering"
+     }
+    ],
+    "tags3": [
+     "USD $335,000.00/Yr."
+    ],
+    "tags4": [
+     "US Careers (External)"
+    ],
+    "tags5": [
+     "USD $268,000.00/Yr."
+    ],
+    "tags6": [
+     "USD $402,000.00/Yr."
+    ],
+    "tags7": [
+     "268000"
+    ],
+    "tags8": [
+     "402000"
+    ],
+    "department": "",
+    "salary_value": 0,
+    "salary_min_value": 0,
+    "salary_max_value": 0,
+    "employment_type": "FULL_TIME",
+    "qualifications": "<p style=\"margin: 0px;\"><span style=\"font-size: 12pt;\"><em><span style=\"font-family: 'Arial',sans-serif; color: black;\">Benefits offered are described:&nbsp; </span></em><span style=\"font-family: 'Arial',sans-serif; color: black;\"><a href=\"https://www.amd.com/en/corporate/careers/benefits.html\" target=\"_blank\" rel=\"noopener\">AMD benefits at a glance</a>.</span></span></p><p style=\"margin: 0px;\"><span style=\"color: black; font-size: 12pt;\">&nbsp;</span></p><p style=\"margin: 0px;\"><span style=\"font-size: 12pt;\"><em><span style=\"font-family: 'Arial',sans-serif; color: black;\">AMD does not accept unsolicited resumes from headhunters, recruitment agencies, or fee-based recruitment services. AMD and its subsidiaries are equal opportunity, inclusive employers and will consider all applicants without regard to age, ancestry, color, marital status, medical condition, mental or physical disability, national origin, race, religion, political and/or third-party affiliation, sex, pregnancy, sexual orientation, gender identity, military or veteran status, or any other characteristic protected by law.&nbsp;&nbsp; We encourage applications from all qualified candidates and will accommodate applicants&rsquo; needs under the respective laws throughout all stages of the recruitment and selection process.</span></em></span></p><p style=\"margin: 0px;\"><span style=\"color: black; font-size: 12pt;\">&nbsp;</span></p><p style=\"margin: 0px;\"><span style=\"font-size: 12pt;\"><em><span style=\"font-family: 'Arial',sans-serif; color: black;\">AMD may use Artificial Intelligence to help screen, assess or select applicants for this position.&nbsp; AMD&rsquo;s &ldquo;Responsible AI Policy&rdquo; is available <a href=\"https://www.amd.com/en/legal/responsible-ai-use-policy.html\" target=\"_blank\" rel=\"noopener\">here.</a></span></em></span></p><p style=\"margin: 0px;\"><span style=\"font-size: 12pt;\"><em><span style=\"font-family: 'Arial',sans-serif; color: black;\">&nbsp;</span></em></span></p><p style=\"margin: 0px;\"><span style=\"font-size: 12pt;\"><em><span style=\"font-family: 'Arial',sans-serif; color: black;\">This posting is for an existing vacancy.</span></em></span></p>",
+    "hiring_organization": "Advanced Micro Devices, Inc",
+    "hiring_organization_logo": "https://www.amd.com/content/dam/code/images/header/amd-header-logo.svg",
+    "responsibilities": "<h1><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Fellow Software Engineer &mdash; AI Performance &amp; Reliability</span></h1><h3 data-start=\"305\" data-end=\"322\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">THE ROLE:</span></h3><p style=\"margin: 0px;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">We are looking for a strong, Principal or Fellow level software engineer to join our AI Infrastructure team. You will work on improving the performance, efficiency, and reliability of AI workloads across both model training and inference.</span></p><p style=\"margin: 0px;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Our team supports a broad range of machine learning systems, including large language models, diffusion models, and recommendation models. You will collaborate closely with customers and internal engineering teams to understand performance bottlenecks, optimize workloads, and ensure that models run reliably at scale.</span></p><p style=\"margin: 0px;\">&nbsp;</p><p style=\"margin: 0px;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">This role is a strong fit for an engineer who enjoys working across the AI software and hardware stack, solving technically challenging performance problems, and partnering directly with customers to make them successful.</span></p><p style=\"margin: 0px;\">&nbsp;</p><p style=\"margin: 0px;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">You will help customers achieve meaningful improvements in model performance and system reliability. You will identify difficult bottlenecks, develop reusable solutions, and help shape the infrastructure and product capabilities needed to run demanding AI workloads efficiently at scale.</span></p><h2><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">THE PERSON:</span></h2><ul data-spread=\"false\"><li style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Profile and optimize AI model training and inference workloads.</span></li><li style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Improve model throughput, latency, memory efficiency, scalability, and reliability.</span></li><li style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Identify bottlenecks across models, frameworks, compilers, runtimes, operating systems, and hardware.</span></li><li style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Optimize workloads involving large language models, diffusion models, recommendation systems, and other modern machine learning architectures.</span></li><li style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Develop performance tooling, benchmarks, automation, and observability systems.</span></li><li style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Investigate and resolve complex production issues affecting AI workloads.</span></li><li style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Collaborate with customers to understand their technical requirements, reproduce issues, and recommend effective solutions.</span></li><li style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Translate customer feedback into product and infrastructure improvements.</span></li><li style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Work closely with machine learning engineers, systems engineers, hardware teams, and product teams.</span></li><li style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Document performance findings, technical recommendations, and best practices.</span></li></ul><h3 data-start=\"1014\" data-end=\"1043\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">KEY RESPONSIBILITIES:</span></h3><ul data-spread=\"false\"><li style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Strong software engineering skills and experience building production-quality systems.</span></li><li style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Experience working with AI infrastructure for model training, inference, or both.</span></li><li style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Demonstrated experience profiling and optimizing machine learning models or AI workloads.</span></li><li style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Strong foundations in computer architecture, including processors, memory hierarchies, parallelism, and performance tradeoffs.</span></li><li style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Solid understanding of systems performance concepts such as latency, throughput, memory bandwidth, utilization, and distributed communication.</span></li><li style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Proficiency in languages such as Python, C++, or similar systems-oriented programming languages.</span></li><li style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Experience with machine learning frameworks such as PyTorch, TensorFlow, or JAX.</span></li><li style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Strong debugging and analytical skills, with the ability to investigate problems across multiple layers of the technology stack.</span></li><li style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Clear written and verbal communication skills.</span></li><li style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">A customer-focused mindset and willingness to work directly with customers through technical evaluations, deployments, troubleshooting, and ongoing support.</span></li></ul><h3 data-start=\"1804\" data-end=\"1833\"><span style=\"font-size: 12pt; font-family: arial, helvetica, sans-serif;\">PREFERRED EXPERIENCE:</span></h3><ul data-spread=\"false\"><li style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Experience optimizing large language models, diffusion models, or recommendation models.</span></li><li style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Experience with GPU, accelerator, or distributed computing environments.</span></li><li style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Familiarity with technologies such as ROCm, HIP, CUDA, Triton, XLA, MLIR, NCCL, or similar performance-oriented tools and runtimes.</span></li><li style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Experience with distributed training, model serving, quantization, compilation, kernel optimization, or memory optimization.</span></li><li style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Experience operating AI systems in production environments.</span></li><li style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Prior experience in solutions engineering, field engineering, developer relations, or another customer-facing technical role.</span></li><li style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">Experience designing benchmarks and conducting systematic performance analysis.</span></li></ul><h1><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">ACADEMIC CREDENTIALS:</span></h1><ul><li style=\"font-size: 12pt;\"><span style=\"font-size: 12pt; font-family: arial, helvetica, sans-serif;\">A PhD (or a master&rsquo;s degree with equivalent experience) in artificial intelligence, machine learning, computer science, or a related field. </span></li></ul><p><span style=\"font-size: 12pt; font-family: arial, helvetica, sans-serif;\"><strong>LOCATION:</strong></span></p><p>&nbsp;</p><p><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">San Jose, CA or Bellevue, WA preferred (Hybrid). Other US locations may be considered.</span></p><p>&nbsp;</p><p><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">#LI-MV1</span></p><p><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt;\">#HYBRID</span></p><p style=\"margin: 0px;\">&nbsp;</p><p style=\"margin: 0px;\">&nbsp;</p>",
+    "posted_date": "2026-07-30T21:28:00+0000",
+    "apply_url": "https://careers-amd.icims.com/jobs/88610/login",
+    "internal": false,
+    "external": false,
+    "searchable": true,
+    "applyable": true,
+    "li_easy_applyable": true,
+    "ats_code": "icims",
+    "hiring_flow_name": "iCIMS ATS Hiring Flow",
+    "isFrontLineAIJob": false,
+    "meta_data": {
+     "mongo": {
+      "mongo_created": true
+     },
+     "openingjobs": {
+      "openingJobId": "0000bfecb5d2f36de1b76ee86fcd2988ef88"
+     },
+     "icims": {
+      "jps_is_public": true,
+      "primary_posted_site_object": {
+       "site": "careers-amd",
+       "siteId": "c0855819-5879-4b81-8974-83b570f1d047",
+       "datePosted": "2026-07-30T21:28:00+0000"
+      },
+      "date_updated": "2026-07-30T21:29:07Z",
+      "config_keys": {
+       "jobposting.external.company.name": "Advanced Micro Devices, Inc",
+       "jobposting.external.indeed.screenerquestions": "1",
+       "icims.external.xml.feeds": "icims.adzuna.xml.enabled,icims.aeroemploiformation.xml.enabled,icims.apec.xml.enabled,icims.careerbuilder.xml.enabled,icims.careerarc.xml.enabled,icims.careerlink.xml.enabled,icims.clearbold.xml.enabled,icims.constructionjobs.xml.enabled,icims.craigslist.xml.enabled,icims.cv-library.xml.enabled,icims.cvaden.xml.enabled,icims.direct-employers.xml.enabled,icims.hireheroesusa.xml.enabled,icims.hireahero.xml.enabled,icims.hirepurpose.xml.enabled,icims.hospitalcareers.xml.enabled,icims.iberempleos.xml.enabled,icims.indeed.xml.enabled,icims.inhersight.xml.enabled,icims.irishjobs.xml.enabled,icims.itjobscafe.xml.enabled,icims.jobbio.xml.enabled,icims.jobcase.xml.enabled,icims.jobsite.xml.enabled,icims.linkedin.xml.enabled,icims.monster.xml.enabled,icims.msep.xml.enabled,icims.nijobs.xml.enabled,icims.oneten.xml.enabled,icims.pallet-labs.xml.enabled,icims.paradox.xml.enabled,icims.practicematch.xml.enabled,icims.prideatwork.xml.enabled,icims.professionaldiversitynetwork.xml.enabled,icims.propellum.xml.enabled,icims.qkly.xml.enabled,icims.radancy.xml.enabled,icims.recruitnet.xml.enabled,icims.recruitmilitary.xml.enabled,icims.regionsjob.xml.enabled,icims.resume-library.xml.enabled,icims.snagajob.xml.enabled,icims.upward.xml.enabled,icims.vonq.xml.enabled,icims.webengineering.xml.enabled,icims.webscribble.xml.enabled,icims.ziprecruiter.xml.enabled,icims.zippia.xml.enabled,icims.nexxt.xml.enabled",
+       "portal.id": "17",
+       "jobposting.external.parent.organization.name": "Advanced Micro Devices, Inc",
+       "ccc.attract.portal.url": "https://careers.amd.com",
+       "icims.config.web.indeed.easy.apply": "0"
+      },
+      "revision_int": 1,
+      "uuid": "48c7d295-e1fc-410d-937e-c23fc69ceb44"
+     },
+     "ats_job_hash": "a1cbd9628469f28d4f33af6750260df9",
+     "googlejobs": {
+      "jobName": "projects/helpful-passage-853/tenants/cb22eb5b-7e00-0000-0000-007edad744d3/jobs/99628147732816582"
+     },
+     "import_id": "65e5583b-8870-4d83-9e03-f1ab35b29bdb",
+     "redirectOnApply": true,
+     "questionservice": {
+      "id": "45759099"
+     },
+     "canonical_url": "https://careers.amd.com/jobs/88610?lang=en-us",
+     "gdpr": false,
+     "last_mod": "2026-07-30T21:29:11+0000",
+     "elasticsearch": {
+      "es_created": true
+     },
+     "opensearch": {
+      "hit_score": "NaN",
+      "hit_explanation": null,
+      "hit_matched_queries": [
+       "internal",
+       "applyable",
+       "term-language",
+       "searchable",
+       "term-client_code"
+      ],
+      "hit_index": "jobs",
+      "hit_shard": null
+     },
+     "import_source": "ImporterService",
+     "client_code": "amd"
+    },
+    "update_date": "2026-07-30T21:29:11+0000",
+    "create_date": "2026-07-30T21:29:11+0000",
+    "category": [
+     " Engineering"
+    ],
+    "full_location": "San Jose, California",
+    "short_location": "San Jose, California",
+    "multipleLocations": false
+   }
+  }
+ ],
+ "locations": [],
+ "totalCount": 1061,
+ "request_id": false,
+ "meta_data": false,
+ "count": 1061,
+ "languageCounts": {
+  "en-us": {
+   "displayName": "English",
+   "count": 1061
+  }
+ },
+ "filter": {
+  "facetList": {
+   "city": [
+    {
+     "term": "Austin",
+     "count": 221
+    },
+    {
+     "term": "Bangalore",
+     "count": 146
+    },
+    {
+     "term": "San Jose",
+     "count": 123
+    },
+    {
+     "term": "Santa Clara",
+     "count": 96
+    },
+    {
+     "term": "Hyderabad",
+     "count": 65
+    },
+    {
+     "term": "MARKHAM",
+     "count": 47
+    },
+    {
+     "term": "Penang",
+     "count": 47
+    },
+    {
+     "term": "Taipei",
+     "count": 42
+    },
+    {
+     "term": "Singapore",
+     "count": 40
+    },
+    {
+     "term": "Secaucus",
+     "count": 29
+    },
+    {
+     "term": "Hsinchu",
+     "count": 21
+    },
+    {
+     "term": "Shanghai",
+     "count": 20
+    },
+    {
+     "term": "Warsaw",
+     "count": 10
+    },
+    {
+     "term": "Beijing",
+     "count": 7
+    },
+    {
+     "term": "Boxborough",
+     "count": 7
+    },
+    {
+     "term": "Dublin",
+     "count": 7
+    },
+    {
+     "term": "Gdansk",
+     "count": 7
+    },
+    {
+     "term": "Taipei City 115",
+     "count": 7
+    },
+    {
+     "term": "VANCOUVER",
+     "count": 7
+    },
+    {
+     "term": "Cambridge",
+     "count": 6
+    },
+    {
+     "term": "Fort Collins",
+     "count": 6
+    },
+    {
+     "term": "Tokyo",
+     "count": 6
+    },
+    {
+     "term": "Belfast",
+     "count": 5
+    },
+    {
+     "term": "Folsom",
+     "count": 5
+    },
+    {
+     "term": "Munich",
+     "count": 5
+    },
+    {
+     "term": "Bellevue",
+     "count": 4
+    },
+    {
+     "term": "Cyberjaya",
+     "count": 4
+    },
+    {
+     "term": "Helsinki",
+     "count": 4
+    },
+    {
+     "term": "IASI",
+     "count": 4
+    },
+    {
+     "term": "Penicuik",
+     "count": 4
+    },
+    {
+     "term": "Seoul",
+     "count": 4
+    },
+    {
+     "term": "Belgrade",
+     "count": 3
+    },
+    {
+     "term": "Cork",
+     "count": 3
+    },
+    {
+     "term": "Markham",
+     "count": 3
+    },
+    {
+     "term": "OTTAWA",
+     "count": 3
+    },
+    {
+     "term": "Seattle",
+     "count": 3
+    },
+    {
+     "term": "CALGARY",
+     "count": 2
+    },
+    {
+     "term": "Shenzhen",
+     "count": 2
+    },
+    {
+     "term": "Cologne",
+     "count": 1
+    },
+    {
+     "term": "Mumbai",
+     "count": 1
+    },
+    {
+     "term": "Nanjing",
+     "count": 1
+    },
+    {
+     "term": "Nis",
+     "count": 1
+    },
+    {
+     "term": "Paris",
+     "count": 1
+    },
+    {
+     "term": "Stockholm",
+     "count": 1
+    },
+    {
+     "term": "Taichung",
+     "count": 1
+    },
+    {
+     "term": "Yerevan",
+     "count": 1
+    }
+   ],
+   "country": [
+    {
+     "term": "United States",
+     "count": 504
+    },
+    {
+     "term": "India",
+     "count": 213
+    },
+    {
+     "term": "Taiwan",
+     "count": 76
+    },
+    {
+     "term": "Canada",
+     "count": 63
+    },
+    {
+     "term": "Malaysia",
+     "count": 51
+    },
+    {
+     "term": "Singapore",
+     "count": 46
+    },
+    {
+     "term": "China",
+     "count": 30
+    },
+    {
+     "term": "Poland",
+     "count": 17
+    },
+    {
+     "term": "United Kingdom",
+     "count": 16
+    },
+    {
+     "term": "Ireland",
+     "count": 10
+    },
+    {
+     "term": "Germany",
+     "count": 7
+    },
+    {
+     "term": "Japan",
+     "count": 6
+    },
+    {
+     "term": "Romania",
+     "count": 5
+    },
+    {
+     "term": "Finland",
+     "count": 4
+    },
+    {
+     "term": "Korea, South",
+     "count": 4
+    },
+    {
+     "term": "Serbia",
+     "count": 4
+    },
+    {
+     "term": "France",
+     "count": 3
+    },
+    {
+     "term": "Armenia",
+     "count": 1
+    },
+    {
+     "term": "Sweden",
+     "count": 1
+    }
+   ],
+   "tags1": [
+    {
+     "term": "No",
+     "count": 1042
+    },
+    {
+     "term": "Yes",
+     "count": 19
+    }
+   ]
+  },
+  "displayLimit": 10,
+  "brands": {
+   "all": [],
+   "shortlist": []
+  },
+  "categories": {
+   "all": [
+    {
+     "category": "Accounting/Finance",
+     "numJobs": 7
+    },
+    {
+     "category": "Communication",
+     "numJobs": 1
+    },
+    {
+     "category": "Customer Service/Support",
+     "numJobs": 1
+    },
+    {
+     "category": "Engineering",
+     "numJobs": 903
+    },
+    {
+     "category": "General Management/ Administration/ Support",
+     "numJobs": 64
+    },
+    {
+     "category": "Human Resources",
+     "numJobs": 2
+    },
+    {
+     "category": "Information Technology",
+     "numJobs": 7
+    },
+    {
+     "category": "Legal",
+     "numJobs": 7
+    },
+    {
+     "category": "Manufacturing",
+     "numJobs": 8
+    },
+    {
+     "category": "Operations",
+     "numJobs": 1
+    },
+    {
+     "category": "Sales / Marketing",
+     "numJobs": 53
+    },
+    {
+     "category": "Student / Intern / Temp",
+     "numJobs": 7
+    }
+   ],
+   "shortlist": [
+    {
+     "category": "Accounting/Finance",
+     "numJobs": 7
+    },
+    {
+     "category": "Communication",
+     "numJobs": 1
+    },
+    {
+     "category": "Customer Service/Support",
+     "numJobs": 1
+    },
+    {
+     "category": "Engineering",
+     "numJobs": 903
+    },
+    {
+     "category": "General Management/ Administration/ Support",
+     "numJobs": 64
+    },
+    {
+     "category": "Human Resources",
+     "numJobs": 2
+    },
+    {
+     "category": "Information Technology",
+     "numJobs": 7
+    },
+    {
+     "category": "Legal",
+     "numJobs": 7
+    },
+    {
+     "category": "Manufacturing",
+     "numJobs": 8
+    },
+    {
+     "category": "Operations",
+     "numJobs": 1
+    },
+    {
+     "category": "Sales / Marketing",
+     "numJobs": 53
+    },
+    {
+     "category": "Student / Intern / Temp",
+     "numJobs": 7
+    }
+   ]
+  },
+  "locations": {
+   "all": [
+    {
+     "city": "Austin",
+     "state": "Texas",
+     "country": "United States",
+     "count": 221
+    },
+    {
+     "city": "Bangalore",
+     "state": "Karnataka",
+     "country": "India",
+     "count": 146
+    },
+    {
+     "city": "Beijing",
+     "state": "Beijing",
+     "country": "China",
+     "count": 7
+    },
+    {
+     "city": "Bellevue",
+     "state": "Washington",
+     "country": "United States",
+     "count": 4
+    },
+    {
+     "city": "Boxborough",
+     "state": "Massachusetts",
+     "country": "United States",
+     "count": 7
+    },
+    {
+     "city": "CALGARY",
+     "state": "Alberta",
+     "country": "Canada",
+     "count": 2
+    },
+    {
+     "city": "Cork",
+     "state": "Cork",
+     "country": "Ireland",
+     "count": 3
+    },
+    {
+     "city": "Dublin",
+     "state": "Dublin",
+     "country": "Ireland",
+     "count": 7
+    },
+    {
+     "city": "Folsom",
+     "state": "California",
+     "country": "United States",
+     "count": 5
+    },
+    {
+     "city": "Fort Collins",
+     "state": "Colorado",
+     "country": "United States",
+     "count": 6
+    },
+    {
+     "city": "Gdansk",
+     "state": "Pomorskie",
+     "country": "Poland",
+     "count": 7
+    },
+    {
+     "city": "Hyderabad",
+     "state": "Telangana",
+     "country": "India",
+     "count": 65
+    },
+    {
+     "city": "IASI",
+     "state": "Iasi",
+     "country": "Romania",
+     "count": 4
+    },
+    {
+     "city": "MARKHAM",
+     "state": "Ontario",
+     "country": "Canada",
+     "count": 47
+    },
+    {
+     "city": "Markham",
+     "state": "Ontario",
+     "country": "Canada",
+     "count": 3
+    },
+    {
+     "city": "Mumbai",
+     "state": "Maharashtra",
+     "country": "India",
+     "count": 1
+    },
+    {
+     "city": "OTTAWA",
+     "state": "Ontario",
+     "country": "Canada",
+     "count": 3
+    },
+    {
+     "city": "Penang",
+     "state": "Pulau Pinang",
+     "country": "Malaysia",
+     "count": 47
+    },
+    {
+     "city": "San Jose",
+     "state": "California",
+     "country": "United States",
+     "count": 123
+    },
+    {
+     "city": "Santa Clara",
+     "state": "California",
+     "country": "United States",
+     "count": 96
+    },
+    {
+     "city": "Seattle",
+     "state": "Washington",
+     "country": "United States",
+     "count": 3
+    },
+    {
+     "city": "Secaucus",
+     "state": "New Jersey",
+     "country": "United States",
+     "count": 29
+    },
+    {
+     "city": "Shanghai",
+     "state": "Shanghai",
+     "country": "China",
+     "count": 20
+    },
+    {
+     "city": "Singapore",
+     "state": "Singapore",
+     "country": "Singapore",
+     "count": 1
+    },
+    {
+     "city": "Taichung",
+     "state": "Taiwan",
+     "country": "Taiwan",
+     "count": 1
+    },
+    {
+     "city": "Tokyo",
+     "state": "Tokyo-to",
+     "country": "Japan",
+     "count": 6
+    },
+    {
+     "city": "VANCOUVER",
+     "state": "British Columbia",
+     "country": "Canada",
+     "count": 7
+    },
+    {
+     "city": "Belfast",
+     "state": null,
+     "country": "United Kingdom",
+     "count": 5
+    },
+    {
+     "city": "Belgrade",
+     "state": null,
+     "country": "Serbia",
+     "count": 3
+    },
+    {
+     "city": "Cambridge",
+     "state": null,
+     "country": "United Kingdom",
+     "count": 6
+    },
+    {
+     "city": "Cologne",
+     "state": null,
+     "country": "Germany",
+     "count": 1
+    },
+    {
+     "city": "Cyberjaya",
+     "state": null,
+     "country": "Malaysia",
+     "count": 4
+    },
+    {
+     "city": "Helsinki",
+     "state": null,
+     "country": "Finland",
+     "count": 4
+    },
+    {
+     "city": "Hsinchu",
+     "state": null,
+     "country": "Taiwan",
+     "count": 21
+    },
+    {
+     "city": "Munich",
+     "state": null,
+     "country": "Germany",
+     "count": 5
+    },
+    {
+     "city": "Nanjing",
+     "state": null,
+     "country": "China",
+     "count": 1
+    },
+    {
+     "city": "Nis",
+     "state": null,
+     "country": "Serbia",
+     "count": 1
+    },
+    {
+     "city": "Paris",
+     "state": null,
+     "country": "France",
+     "count": 1
+    },
+    {
+     "city": "Penicuik",
+     "state": null,
+     "country": "United Kingdom",
+     "count": 4
+    },
+    {
+     "city": "Seoul",
+     "state": null,
+     "country": "Korea, South",
+     "count": 4
+    },
+    {
+     "city": "Shenzhen",
+     "state": null,
+     "country": "China",
+     "count": 2
+    },
+    {
+     "city": "Singapore",
+     "state": null,
+     "country": "Singapore",
+     "count": 39
+    },
+    {
+     "city": "Stockholm",
+     "state": null,
+     "country": "Sweden",
+     "count": 1
+    },
+    {
+     "city": "Taipei City 115",
+     "state": null,
+     "country": "Taiwan",
+     "count": 7
+    },
+    {
+     "city": "Taipei",
+     "state": null,
+     "country": "Taiwan",
+     "count": 42
+    },
+    {
+     "city": "Warsaw",
+     "state": null,
+     "country": "Poland",
+     "count": 10
+    },
+    {
+     "city": "Yerevan",
+     "state": null,
+     "country": "Armenia",
+     "count": 1
+    },
+    {
+     "city": null,
+     "state": "Arizona",
+     "country": "United States",
+     "count": 1
+    },
+    {
+     "city": null,
+     "state": "California",
+     "country": "United States",
+     "count": 1
+    },
+    {
+     "city": null,
+     "state": "Karnataka",
+     "country": "India",
+     "count": 1
+    },
+    {
+     "city": null,
+     "state": "Massachusetts",
+     "country": "United States",
+     "count": 1
+    },
+    {
+     "city": null,
+     "state": "New Jersey",
+     "country": "United States",
+     "count": 1
+    },
+    {
+     "city": null,
+     "state": "New York",
+     "country": "United States",
+     "count": 1
+    },
+    {
+     "city": null,
+     "state": "North Carolina",
+     "country": "United States",
+     "count": 1
+    },
+    {
+     "city": null,
+     "state": "Singapore",
+     "country": "Singapore",
+     "count": 6
+    },
+    {
+     "city": null,
+     "state": "South Carolina",
+     "country": "United States",
+     "count": 1
+    },
+    {
+     "city": null,
+     "state": "Texas",
+     "country": "United States",
+     "count": 3
+    },
+    {
+     "city": null,
+     "state": null,
+     "country": "Canada",
+     "count": 1
+    },
+    {
+     "city": null,
+     "state": null,
+     "country": "France",
+     "count": 2
+    },
+    {
+     "city": null,
+     "state": null,
+     "country": "Germany",
+     "count": 1
+    },
+    {
+     "city": null,
+     "state": null,
+     "country": "Romania",
+     "count": 1
+    },
+    {
+     "city": null,
+     "state": null,
+     "country": "Taiwan",
+     "count": 5
+    },
+    {
+     "city": null,
+     "state": null,
+     "country": "United Kingdom",
+     "count": 1
+    }
+   ],
+   "shortlist": [
+    {
+     "city": "Austin",
+     "state": "Texas",
+     "country": "United States",
+     "count": 221
+    },
+    {
+     "city": "Bangalore",
+     "state": "Karnataka",
+     "country": "India",
+     "count": 146
+    },
+    {
+     "city": "Beijing",
+     "state": "Beijing",
+     "country": "China",
+     "count": 7
+    },
+    {
+     "city": "Bellevue",
+     "state": "Washington",
+     "country": "United States",
+     "count": 4
+    },
+    {
+     "city": "Boxborough",
+     "state": "Massachusetts",
+     "country": "United States",
+     "count": 7
+    },
+    {
+     "city": "CALGARY",
+     "state": "Alberta",
+     "country": "Canada",
+     "count": 2
+    },
+    {
+     "city": "Cork",
+     "state": "Cork",
+     "country": "Ireland",
+     "count": 3
+    },
+    {
+     "city": "Dublin",
+     "state": "Dublin",
+     "country": "Ireland",
+     "count": 7
+    },
+    {
+     "city": "Folsom",
+     "state": "California",
+     "country": "United States",
+     "count": 5
+    },
+    {
+     "city": "Fort Collins",
+     "state": "Colorado",
+     "country": "United States",
+     "count": 6
+    },
+    {
+     "city": "Gdansk",
+     "state": "Pomorskie",
+     "country": "Poland",
+     "count": 7
+    },
+    {
+     "city": "Hyderabad",
+     "state": "Telangana",
+     "country": "India",
+     "count": 65
+    },
+    {
+     "city": "IASI",
+     "state": "Iasi",
+     "country": "Romania",
+     "count": 4
+    },
+    {
+     "city": "MARKHAM",
+     "state": "Ontario",
+     "country": "Canada",
+     "count": 47
+    },
+    {
+     "city": "Markham",
+     "state": "Ontario",
+     "country": "Canada",
+     "count": 3
+    },
+    {
+     "city": "Mumbai",
+     "state": "Maharashtra",
+     "country": "India",
+     "count": 1
+    },
+    {
+     "city": "OTTAWA",
+     "state": "Ontario",
+     "country": "Canada",
+     "count": 3
+    },
+    {
+     "city": "Penang",
+     "state": "Pulau Pinang",
+     "country": "Malaysia",
+     "count": 47
+    },
+    {
+     "city": "San Jose",
+     "state": "California",
+     "country": "United States",
+     "count": 123
+    },
+    {
+     "city": "Santa Clara",
+     "state": "California",
+     "country": "United States",
+     "count": 96
+    },
+    {
+     "city": "Seattle",
+     "state": "Washington",
+     "country": "United States",
+     "count": 3
+    },
+    {
+     "city": "Secaucus",
+     "state": "New Jersey",
+     "country": "United States",
+     "count": 29
+    },
+    {
+     "city": "Shanghai",
+     "state": "Shanghai",
+     "country": "China",
+     "count": 20
+    },
+    {
+     "city": "Singapore",
+     "state": "Singapore",
+     "country": "Singapore",
+     "count": 1
+    },
+    {
+     "city": "Taichung",
+     "state": "Taiwan",
+     "country": "Taiwan",
+     "count": 1
+    },
+    {
+     "city": "Tokyo",
+     "state": "Tokyo-to",
+     "country": "Japan",
+     "count": 6
+    },
+    {
+     "city": "VANCOUVER",
+     "state": "British Columbia",
+     "country": "Canada",
+     "count": 7
+    },
+    {
+     "city": "Belfast",
+     "state": null,
+     "country": "United Kingdom",
+     "count": 5
+    },
+    {
+     "city": "Belgrade",
+     "state": null,
+     "country": "Serbia",
+     "count": 3
+    },
+    {
+     "city": "Cambridge",
+     "state": null,
+     "country": "United Kingdom",
+     "count": 6
+    },
+    {
+     "city": "Cologne",
+     "state": null,
+     "country": "Germany",
+     "count": 1
+    },
+    {
+     "city": "Cyberjaya",
+     "state": null,
+     "country": "Malaysia",
+     "count": 4
+    },
+    {
+     "city": "Helsinki",
+     "state": null,
+     "country": "Finland",
+     "count": 4
+    },
+    {
+     "city": "Hsinchu",
+     "state": null,
+     "country": "Taiwan",
+     "count": 21
+    },
+    {
+     "city": "Munich",
+     "state": null,
+     "country": "Germany",
+     "count": 5
+    },
+    {
+     "city": "Nanjing",
+     "state": null,
+     "country": "China",
+     "count": 1
+    },
+    {
+     "city": "Nis",
+     "state": null,
+     "country": "Serbia",
+     "count": 1
+    },
+    {
+     "city": "Paris",
+     "state": null,
+     "country": "France",
+     "count": 1
+    },
+    {
+     "city": "Penicuik",
+     "state": null,
+     "country": "United Kingdom",
+     "count": 4
+    },
+    {
+     "city": "Seoul",
+     "state": null,
+     "country": "Korea, South",
+     "count": 4
+    },
+    {
+     "city": "Shenzhen",
+     "state": null,
+     "country": "China",
+     "count": 2
+    },
+    {
+     "city": "Singapore",
+     "state": null,
+     "country": "Singapore",
+     "count": 39
+    },
+    {
+     "city": "Stockholm",
+     "state": null,
+     "country": "Sweden",
+     "count": 1
+    },
+    {
+     "city": "Taipei City 115",
+     "state": null,
+     "country": "Taiwan",
+     "count": 7
+    },
+    {
+     "city": "Taipei",
+     "state": null,
+     "country": "Taiwan",
+     "count": 42
+    },
+    {
+     "city": "Warsaw",
+     "state": null,
+     "country": "Poland",
+     "count": 10
+    },
+    {
+     "city": "Yerevan",
+     "state": null,
+     "country": "Armenia",
+     "count": 1
+    },
+    {
+     "city": null,
+     "state": "Arizona",
+     "country": "United States",
+     "count": 1
+    },
+    {
+     "city": null,
+     "state": "California",
+     "country": "United States",
+     "count": 1
+    },
+    {
+     "city": null,
+     "state": "Karnataka",
+     "country": "India",
+     "count": 1
+    },
+    {
+     "city": null,
+     "state": "Massachusetts",
+     "country": "United States",
+     "count": 1
+    },
+    {
+     "city": null,
+     "state": "New Jersey",
+     "country": "United States",
+     "count": 1
+    },
+    {
+     "city": null,
+     "state": "New York",
+     "country": "United States",
+     "count": 1
+    },
+    {
+     "city": null,
+     "state": "North Carolina",
+     "country": "United States",
+     "count": 1
+    },
+    {
+     "city": null,
+     "state": "Singapore",
+     "country": "Singapore",
+     "count": 6
+    },
+    {
+     "city": null,
+     "state": "South Carolina",
+     "country": "United States",
+     "count": 1
+    },
+    {
+     "city": null,
+     "state": "Texas",
+     "country": "United States",
+     "count": 3
+    },
+    {
+     "city": null,
+     "state": null,
+     "country": "Canada",
+     "count": 1
+    },
+    {
+     "city": null,
+     "state": null,
+     "country": "France",
+     "count": 2
+    },
+    {
+     "city": null,
+     "state": null,
+     "country": "Germany",
+     "count": 1
+    },
+    {
+     "city": null,
+     "state": null,
+     "country": "Romania",
+     "count": 1
+    },
+    {
+     "city": null,
+     "state": null,
+     "country": "Taiwan",
+     "count": 5
+    },
+    {
+     "city": null,
+     "state": null,
+     "country": "United Kingdom",
+     "count": 1
+    }
+   ]
+  },
+  "experienceLevels": {
+   "all": [],
+   "shortlist": []
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{% extends "base.html.j2" %}
+{% block content %}
+<h1>Calendar</h1>
+<h2>Application deadlines</h2>
+<div class="card"><table>
+<tr><th>deadline</th><th>company</th><th>action</th><th>status</th></tr>
+{% for a in apps %}
+<tr><td class="{% if a.deadline <= today %}red{% endif %}"><strong>{{ a.deadline }}</strong></td>
+    <td>{{ a.company or "General" }}</td><td>{{ a.next_action or "" }}</td>
+    <td><span class="pill">{{ a.status }}</span></td></tr>
+{% else %}<tr><td class="muted" colspan="4">No dated items.</td></tr>{% endfor %}
+</table></div>
+<h2>Deadlines found in JDs</h2>
+<div class="card"><table>
+{% for s in score_deadlines %}
+<tr><td><strong>{{ s.deadline_date }}</strong></td>
+    <td><a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.company or "" }}: {{ s.title }}</a></td></tr>
+{% else %}<tr><td class="muted">None extracted yet.</td></tr>{% endfor %}
+</table></div>
+{% endblock %}

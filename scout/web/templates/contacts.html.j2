@@ -1,0 +1,32 @@
+{% extends "base.html.j2" %}
+{% block content %}
+<h1>Contacts</h1>
+<form method="post" action="/contacts" class="card" style="display:flex; gap:8px; flex-wrap:wrap;">
+  <select name="company_id">{% for co in comps %}<option value="{{ co.id }}">{{ co.name }}</option>{% endfor %}</select>
+  <input name="name" placeholder="name" required>
+  <input name="title" placeholder="title">
+  <select name="state">{% for st in ["identified","cold","warmed","asked","referred","champion","dormant"] %}<option>{{ st }}</option>{% endfor %}</select>
+  <input name="cadence_days" type="number" value="14" style="width:70px;" title="touch cadence, days">
+  <input name="notes" placeholder="notes" size="24">
+  <button class="primary">Add</button>
+</form>
+<div class="card"><table>
+<tr><th>name</th><th>company</th><th>state</th><th>next touch</th><th></th></tr>
+{% for ct in rows %}
+<tr class="{% if ct.next_touch_due and ct.next_touch_due <= now and ct.state in ['warmed','asked','referred','champion'] %}overdue{% endif %}">
+  <td>{{ ct.name }} <span class="muted">{{ ct.title or "" }}</span></td>
+  <td>{{ ct.company or "" }}</td>
+  <td><span class="pill">{{ ct.state }}</span></td>
+  <td class="muted">{{ (ct.next_touch_due or "")[:10] }}</td>
+  <td>
+    <form class="inline" method="post" action="/contacts/{{ ct.id }}/touch">
+      <select name="state"><option value="">same state</option>
+        {% for st in ["cold","warmed","asked","referred","champion","dormant"] %}<option>{{ st }}</option>{% endfor %}
+      </select>
+      <button>Touched today</button>
+    </form>
+  </td>
+</tr>
+{% else %}<tr><td class="muted" colspan="5">No contacts yet.</td></tr>{% endfor %}
+</table></div>
+{% endblock %}

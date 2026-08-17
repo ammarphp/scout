@@ -1,0 +1,49 @@
+{% extends "base.html.j2" %}
+{% block content %}
+<h1>Review queue <span class="muted">{{ total }} waiting{% if total > per_page %}, showing {{ rows|length }} (page {{ page_num }}){% endif %}</span></h1>
+<p class="muted" style="margin-top:-6px;">Scout finds and scores roles. It never submits an application and never contacts anyone. The buttons on the right record what <strong>you</strong> did.</p>
+{% if not rows %}<div class="card">Queue is clear.</div>{% endif %}
+{% if total > per_page %}
+<div class="card">
+  {% if page_num > 1 %}<a class="btn" href="/review?page_num={{ page_num - 1 }}">Previous</a>{% endif %}
+  {% if page_num * per_page < total %}<a class="btn" href="/review?page_num={{ page_num + 1 }}">Next {{ per_page }}</a>{% endif %}
+</div>
+{% endif %}
+{% for r in rows %}
+<div class="card">
+  <div style="display:flex; justify-content:space-between; gap:12px;">
+    <div>
+      <span class="score">{% if r.score is not none %}{{ r.score }}/10{% else %}?{% endif %}</span>
+      <strong><a href="{{ r.url }}" target="_blank" rel="noopener">{{ r.company or "Unknown" }}: {{ r.title }}</a></strong>
+      <span class="tier tier-{{ r.tier }}">{{ r.tier or "?" }}</span>
+      <span class="pill">{{ r.verdict }}</span>
+      {% if r.resume_variant %}<span class="pill">{{ r.resume_variant }}</span>{% endif %}
+      {% if r.deadline_date %}<span class="red">deadline {{ r.deadline_date }}</span>{% endif %}
+      <div class="muted">{{ r.location }} | first seen {{ r.first_seen[:10] }} | <a href="/companies/{{ r.cid }}">company page</a></div>
+      <div style="font-size:14px; margin-top:4px;">{{ r.rationale or "" }}</div>
+      {% if r.lead_bullets and r.lead_bullets != '[]' %}<div class="muted">Lead with: {{ r.lead_bullets|payload|join(" · ") }}</div>{% endif %}
+    </div>
+    <div style="white-space:nowrap;">
+      <form class="inline" method="post" action="/postings/{{ r.pid }}/action">
+        <input type="hidden" name="action" value="applied">
+        <input type="hidden" name="variant" value="{{ r.resume_variant or '' }}">
+        <button class="act" title="Record that YOU submitted this application. Scout never submits anything.">I applied</button>
+      </form>
+      <form class="inline" method="post" action="/postings/{{ r.pid }}/action">
+        <input type="hidden" name="action" value="star">
+        <button class="act" title="Keep this at hand">Star</button>
+      </form>
+      <form class="inline" method="post" action="/postings/{{ r.pid }}/action">
+        <input type="hidden" name="action" value="snooze">
+        <button class="act" title="Hide for 7 days">Snooze 7d</button>
+      </form>
+      <form class="inline" method="post" action="/postings/{{ r.pid }}/action">
+        <input type="hidden" name="action" value="dismiss">
+        <input name="reason" placeholder="why not" size="9">
+        <button class="act" title="Remove from the queue and teach the scorer">Not for me</button>
+      </form>
+    </div>
+  </div>
+</div>
+{% endfor %}
+{% endblock %}

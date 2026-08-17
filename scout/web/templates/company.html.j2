@@ -1,0 +1,64 @@
+{% extends "base.html.j2" %}
+{% block content %}
+<h1>{{ c.name }} <span class="tier tier-{{ c.tier }}">{{ c.tier or "?" }}</span>
+  <span class="pill">{{ c.category or "" }}</span> <span class="pill">{{ c.channel or "" }}</span></h1>
+<div class="card">
+  <div class="muted">sponsorship: {{ c.sponsorship }} {% if c.sponsorship_evidence %}| {{ c.sponsorship_evidence }}{% endif %}</div>
+  {% if c.funding %}<div class="muted">funding: {{ c.funding }} {% if c.team_size %}| team {{ c.team_size }}{% endif %}</div>{% endif %}
+  {% if c.thesis %}<p>{{ c.thesis }}</p>{% endif %}
+  {% if c.triggers %}<p class="muted">triggers: {{ c.triggers }}</p>{% endif %}
+  <form method="post" action="/companies/{{ c.id }}/update" style="display:flex; gap:8px; margin-top:8px;">
+    <select name="tier"><option value="">change tier</option>
+      {% for t in ["1","2","3","watch","blocked"] %}<option>{{ t }}</option>{% endfor %}
+    </select>
+    <input name="note" placeholder="add note" size="28">
+    <select name="request_kind"><option value="">request...</option>
+      <option value="research">research dossier</option>
+      <option value="brief">contact brief</option>
+    </select>
+    <button class="primary">Save</button>
+  </form>
+</div>
+
+{% if dossiers %}<h2>Dossiers</h2>
+{% for d in dossiers %}
+<div class="card"><span class="pill">{{ d.kind }}</span> <span class="muted">{{ d.generated_at[:10] }} {{ d.status }}</span>
+  <div class="dossier">{{ d.content_md|md|safe }}</div></div>
+{% endfor %}{% endif %}
+
+<h2>Postings</h2>
+<div class="card"><table>
+<tr><th>title</th><th>score</th><th>state</th><th>seen</th></tr>
+{% for p in postings %}
+<tr><td><a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.title }}</a> <span class="muted">{{ p.location }}</span></td>
+    <td>{{ p.score if p.score is not none else "" }} {{ p.verdict or "" }}</td>
+    <td>{% if p.closed_at %}<span class="muted">closed {{ p.closed_at[:10] }}</span>{% else %}<span class="ok">open</span>{% endif %}</td>
+    <td class="muted">{{ p.first_seen[:10] }}</td></tr>
+{% endfor %}
+</table></div>
+
+<h2>Contacts</h2>
+<div class="card"><table>
+{% for ct in contacts %}
+<tr><td>{{ ct.name }} <span class="muted">{{ ct.title or "" }}</span></td>
+    <td><span class="pill">{{ ct.state }}</span></td>
+    <td class="muted">due {{ (ct.next_touch_due or "")[:10] }}</td></tr>
+{% else %}<tr><td class="muted">none yet</td></tr>{% endfor %}
+</table></div>
+
+<h2>Boards</h2>
+<div class="card"><table>
+{% for b in boards %}
+<tr><td>{{ b.ats }}</td><td class="muted" style="word-break:break-all;">{{ b.endpoint }}</td>
+    <td>{% if b.consecutive_failures >= 3 %}<span class="red">failing x{{ b.consecutive_failures }}</span>
+        {% else %}<span class="ok">ok</span>{% endif %}</td>
+    <td class="muted">last ok {{ (b.last_ok_at or "never")[:16] }}</td></tr>
+{% else %}<tr><td class="muted">no boards; polled via aggregates or manual watch</td></tr>{% endfor %}
+</table></div>
+
+<h2>Recent events</h2>
+<div class="card"><table>
+{% for e in events %}<tr><td class="muted">{{ e.ts[:16] }}</td><td>{{ e.kind }}</td>
+<td class="muted">{{ (e.payload_json or "")[:110] }}</td></tr>{% endfor %}
+</table></div>
+{% endblock %}

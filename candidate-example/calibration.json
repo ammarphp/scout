@@ -1,0 +1,14 @@
+{
+  "caps": {
+    "cohort_match": 10,
+    "junior": 8,
+    "unverified": 7,
+    "years_2_4_commercial": 10,
+    "years_2_4_technical": 9,
+    "years_5_plus": 7,
+    "wrong_cohort": 6,
+    "domain_gap_moderate": 7,
+    "domain_gap_large": 5
+  },
+  "experience_model": "Alex has 3 years of commercial product-analytics experience. Roles asking 2-4 years are their center of mass and may score to 10. Roles asking 5+ years are a stretch: cap 7 unless the substance is exactly their stack. New-grad programs are the wrong cohort: cap 6."
+}
